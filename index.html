@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidad de Trivia Race</title>
+<meta name="description" content="Política de privacidad del juego Trivia Race, de Atalaya Labs.">
+<link rel="alternate" hreflang="es" href="index.html">
+<link rel="alternate" hreflang="en" href="en.html">
+<link rel="alternate" hreflang="de" href="de.html">
+<link rel="alternate" hreflang="fr" href="fr.html">
+<link rel="alternate" hreflang="it" href="it.html">
+<link rel="icon" href="icon.png">
+<script>
+(function () {
+  if (location.hash === '#es') return;
+  var l = (navigator.language || '').slice(0, 2);
+  var p = {en: 'en.html', de: 'de.html', fr: 'fr.html', it: 'it.html'}[l];
+  if (p) location.replace(p);
+})();
+</script>
+<style>
+  :root { color-scheme: light dark; --accent: #6a3fc7; }
+  body {
+    margin: 0; font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    color: #1d2430; background: #f7f6fb;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 24px 20px 64px; }
+  nav { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: .95rem; margin-bottom: 20px; }
+  nav a[aria-current] { font-weight: 700; text-decoration: none; color: inherit; }
+  header { display: flex; align-items: center; gap: 16px; margin-bottom: 8px; }
+  header img { width: 64px; height: 64px; border-radius: 14px; }
+  h1 { font-size: 1.7rem; line-height: 1.2; margin: 0; }
+  h2 { font-size: 1.2rem; margin: 2em 0 .4em; color: var(--accent); }
+  .fecha { color: #5b6573; margin: 0 0 1.5em; }
+  .resumen { background: #ece6fa; border-left: 4px solid var(--accent); padding: 12px 16px; border-radius: 6px; }
+  a { color: var(--accent); }
+  li { margin: .3em 0; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e4e8ee; background: #14121c; }
+    :root { --accent: #b59cff; }
+    .fecha { color: #9aa4b2; }
+    .resumen { background: #241d38; }
+  }
+</style>
+</head>
+<body>
+<main>
+<nav>
+  <a href="index.html#es" hreflang="es" lang="es" aria-current="page">Español</a>
+  <a href="en.html" hreflang="en" lang="en">English</a>
+  <a href="de.html" hreflang="de" lang="de">Deutsch</a>
+  <a href="fr.html" hreflang="fr" lang="fr">Français</a>
+  <a href="it.html" hreflang="it" lang="it">Italiano</a>
+</nav>
+<header>
+  <img src="icon.png" alt="">
+  <h1>Política de privacidad de Trivia Race</h1>
+</header>
+<p class="fecha">Última actualización: 18 de diciembre de 2026</p>
+<p>Trivia Race es un juego de carreras con preguntas de cultura general para
+Android, de Atalaya Labs, pensado para mayores de 13 años. Esta política
+explica qué datos usa, para qué y qué puedes hacer con ellos.</p>
+<p class="resumen">Resumen: la app <strong>muestra anuncios de Google AdMob</strong>
+y usa <strong>Google Analytics</strong> para saber cómo se juega. En Europa te
+pide permiso antes de personalizar anuncios. No hay compras, no hay chat y no
+se pide nombre, correo ni ningún otro dato personal.</p>
+
+<h2>Responsable</h2>
+<p>Atalaya Labs, desarrollador de Trivia Race. Contacto: <a href="mailto:atalayalabs@gmail.com">atalayalabs@gmail.com</a>.</p>
+
+<h2>Datos que se quedan en tu dispositivo</h2>
+<p>El juego guarda en el propio móvil tus mejores tiempos, tus aciertos y
+fallos por categoría, el último apodo que usaste, el idioma y si tienes la
+música y los efectos encendidos. Estos datos no se envían a ningún sitio y se
+borran al desinstalar la app.</p>
+
+<h2>Publicidad (Google AdMob)</h2>
+<p>La app muestra anuncios de Google AdMob. Para mostrarlos, AdMob puede usar
+el identificador de publicidad del dispositivo, la dirección IP (de la que
+deduce una ubicación aproximada), datos técnicos (modelo, sistema, idioma) y
+datos de interacción con los anuncios.</p>
+<p>En el Espacio Económico Europeo, el Reino Unido y Suiza, la primera vez que
+abres la app se te pide el consentimiento. Si no lo das, los anuncios no son
+personalizados. Puedes cambiar tu elección cuando quieras con el botón
+<strong>Privacidad y anuncios</strong> de la pantalla de inicio. En cualquier país puedes
+borrar o restablecer el identificador de publicidad en los ajustes de Android
+(Google → Anuncios). Los anuncios están limitados a contenido apto para
+mayores de 12 años.</p>
+<p>Más información: <a href="https://policies.google.com/technologies/partner-sites">cómo usa Google los datos de los
+sitios y apps que usan sus servicios</a>.</p>
+
+<h2>Estadísticas de uso (Google Analytics para Firebase)</h2>
+<p>Para mejorar el juego usamos Google Analytics para Firebase, que recoge de
+forma agregada cuántas personas juegan, cuánto tiempo, en qué país y con qué
+dispositivo, además de datos de las partidas (categoría, escenario, tiempo,
+aciertos y fallos). No se envía el apodo ni nada que te identifique por tu
+nombre. En Europa, Analytics respeta lo que elijas en el aviso de
+consentimiento.</p>
+
+<h2>Modo online (carreras con amigos)</h2>
+<p>Solo si usas «Jugar online», la app usa Google Firebase (Firebase
+Authentication y Firebase Realtime Database) para que los jugadores de una
+misma sala se vean:</p>
+<ul>
+  <li><strong>Un identificador anónimo</strong> que crea Firebase Authentication
+    para el dispositivo. No está ligado a ningún nombre, correo ni cuenta.</li>
+  <li><strong>El apodo</strong> que escribas. Lo ven solo los jugadores de tu
+    sala. Te recomendamos no usar tu nombre real.</li>
+  <li><strong>Los datos de la carrera</strong>: posición, carril, velocidad,
+    si estás respondiendo una pregunta y tiempo de llegada, que se comparten en directo con los demás
+    jugadores de la sala.</li>
+</ul>
+<p>Estos datos se borran del servidor cuando sales de la sala o pierdes la
+conexión, y la sala entera se borra cuando se va el último jugador. Los
+servidores están en la Unión Europea (Bélgica).</p>
+
+<h2>Bases legales</h2>
+<ul>
+  <li><strong>Consentimiento</strong> (art. 6.1.a del RGPD): anuncios
+    personalizados y estadísticas en Europa. Puedes retirarlo cuando quieras
+    con el botón Privacidad y anuncios.</li>
+  <li><strong>Prestación del servicio que pides</strong> (art. 6.1.b): el modo
+    online.</li>
+  <li><strong>Interés legítimo</strong> (art. 6.1.f): anuncios no
+    personalizados para financiar un juego gratuito, y la seguridad técnica
+    del servicio.</li>
+</ul>
+
+<h2>Con quién se comparten</h2>
+<p>Solo con Google, como proveedor de AdMob, Analytics y Firebase. No vendemos
+datos a nadie. Google puede tratar algunos datos fuera de la Unión Europea con
+las garantías que exige el RGPD (cláusulas contractuales tipo y el Marco de
+Privacidad de Datos UE-EE. UU.). Consulta la
+<a href="https://policies.google.com/privacy">política de privacidad de Google</a> y la de
+<a href="https://firebase.google.com/support/privacy">Firebase</a>.</p>
+
+<h2>Edad</h2>
+<p>Trivia Race está pensado para mayores de 13 años y no está dirigido a niños
+menores de esa edad. En España, para aceptar anuncios personalizados hay que
+tener al menos 14 años; si eres menor, pide permiso a tu padre, madre o
+tutor. Si sabemos que hemos recibido datos de un menor de 13 años, los
+borraremos.</p>
+
+<h2>Tus derechos</h2>
+<p>Puedes pedir el acceso, la rectificación, el borrado, la oposición, la
+limitación del tratamiento y la portabilidad de tus datos escribiendo a
+<a href="mailto:atalayalabs@gmail.com">atalayalabs@gmail.com</a>. Responderemos en un plazo máximo de un mes. Los datos del modo online
+se borran solos al salir de la sala, y los que tratan AdMob y Analytics los
+gestionas también desde el botón Privacidad y anuncios y los ajustes de Android. Si
+crees que no hemos atendido bien tu petición, puedes reclamar ante la
+<a href="https://www.aepd.es">Agencia Española de Protección de Datos</a>.</p>
+
+<h2>Cambios</h2>
+<p>Si cambiamos esta política, publicaremos la nueva versión en esta misma
+página con la fecha actualizada.</p>
+</main>
+</body>
+</html>
